@@ -1,0 +1,17 @@
+zone,strategy,keur_per_mw_year,days
+FI,da_fc,18.649,635
+FI,da_pf,43.561,635
+FI,fcrd_only,114.220,635
+FI,fcrn_da,109.532,635
+FI,imbalance_pf,214.358,635
+FI,stack_fc,121.724,635
+FI,stack_pf,175.055,635
+SE3,da_fc,31.812,635
+SE3,da_pf,45.609,635
+SE3,fcrd_only,74.579,635
+SE3,fcrn_da,174.361,635
+SE3,imbalance_pf,182.898,635
+SE3,stack_fc,167.333,635
+SE3,stack_pf,199.786,635
+DE,da_fc,69.667,638
+DE,da_pf,81.224,638

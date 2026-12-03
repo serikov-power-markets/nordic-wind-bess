@@ -1,0 +1,9 @@
+target,model,mae_mw,rmse_mw,bias_mw,mae_pct_of_mean,hours
+wind,persistence,1687.245,2158.661,1.141,67.476,16776
+wind,weather_only,629.519,853.063,-77.561,25.176,16776
+wind,tso,430.556,598.620,187.691,17.219,16776
+wind,corrected,390.281,545.848,26.673,15.608,16776
+load,persistence,615.768,828.385,-16.098,6.275,16776
+load,weather_only,563.435,705.890,-516.463,5.742,16776
+load,tso,292.403,380.614,-50.118,2.980,16776
+load,corrected,259.534,338.808,-47.977,2.645,16776

@@ -1,0 +1,7 @@
+target,model,mae_minus_tso,newey_west_t
+wind,corrected,-40.276,-5.224
+wind,weather_only,198.963,9.797
+wind,persistence,1256.688,22.737
+load,corrected,-32.869,-5.759
+load,weather_only,271.032,10.066
+load,persistence,323.365,10.764

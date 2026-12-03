@@ -1,0 +1,7 @@
+portfolio,forecast,mean_cost_minus_tso_eur_per_h,newey_west_t
+wind,corrected,7.123,1.134
+wind,weather_only,6.736,0.312
+wind,persistence,-50.743,-0.743
+load,corrected,-2.908,-1.718
+load,weather_only,-8.540,-1.274
+load,persistence,11.801,1.421
