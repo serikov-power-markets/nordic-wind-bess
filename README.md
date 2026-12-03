@@ -1,4 +1,4 @@
-# nord-bess
+# nordic-wind-bess
 
 Wind forecasts, imbalance cost and a battery on the day-ahead and frequency containment reserve (FCR)
 markets of Finland and Sweden, on public data from January 2023 to November 2026, compared with
